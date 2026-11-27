@@ -1,0 +1,14 @@
+name: README
+
+on: [push, pull_request]
+
+permissions:
+  contents: read
+
+jobs:
+
+  readme:
+    uses: MartinPdeS/MPSActions/.github/workflows/run_quality.yml@v2
+    with:
+      install-command: python -m pip install --upgrade pip && python -m pip install --group readme
+      quality-command: mps-maintenance readme --check
