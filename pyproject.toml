@@ -8,5 +8,5 @@ readme = "README.rst"
 Repository = "https://github.com/MartinPdeS/OCT_calibration"
 
 [dependency-groups]
-documentation = ["MartinPdeS-docs==0.6.1"]
-readme = ["martinpdes-maintenance==0.2.4"]
+documentation = ["MartinPdeS-docs"]
+readme = ["martinpdes-maintenance"]
