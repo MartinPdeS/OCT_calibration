@@ -31,4 +31,4 @@ Run ``make test_calibration`` to exercise the bundled mirror data. See the `cali
 License
 -------
 
-See the `PyOCTCalibration license <https://github.com/MartinPdeS/OCT_calibration/blob/HEAD/LICENSE>`__ for terms of use.
+Read the `PyOCTCalibration license <https://github.com/MartinPdeS/OCT_calibration/blob/HEAD/LICENSE>`__.
